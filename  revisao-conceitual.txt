@@ -1,0 +1,41 @@
+O que é uma variável?
+é um espaço na memória do computador utilizado para armazenar um valor que pode ser utilizado
+e manipulado durante a execução de um programa.
+
+Diferença entre let, var e const.
+`var`, `let` e `const` são formas de declarar variáveis em JavaScript.
+
+A principal diferença está no escopo e na possibilidade de alterar o valor.
+
+'var' tem escopo de função, pode ser redeclarada e reatribuída. Seu uso não é recomendado em códigos modernos.
+'let' tem escopo de bloco, não pode ser redeclarada no mesmo escopo, mas pode ter seu valor alterado.
+'const' também tem escopo de bloco, não pode ser redeclarada nem reatribuída, sendo usada para valores que não devem mudar.
+
+Em resumo: use 'const' quando o valor for fixo, 'let' quando puder mudar e evite 'var'.
+
+
+O que é uma função?
+é um bloco de código organizado para executar uma tarefa específica.
+Ela pode receber parâmetros (entradas), processar informações e retornar um resultado.
+
+O que é um array?
+é uma estrutura de dados utilizada para armazenar vários valores em uma única variável,
+organizados em sequência e acessados por índice (posição)
+
+O que é um objeto?
+é uma estrutura de dados composta por pares chave: valor.
+Ele permite organizar informações relacionadas em uma única estrutura, 
+representando entidades do mundo real, como um usuário, produto ou pedido.
+
+O que é uma condição (if/else)?
+Uma estrutura condicional (if/else) permite que o programa tome decisões.
+Ela executa um bloco de código se a condição for verdadeira (true) e outro bloco se for falsa (false).
+
+O que é um laço de repetição?
+é uma estrutura que permite executar um bloco de código várias vezes,
+enquanto uma condição for verdadeira ou por um número determinado de repetições.
+
+O que é JSON?
+JSON (JavaScript Object Notation) é um formato leve de troca de dados estruturado em pares chave-valor.
+É amplamente utilizado na comunicação entre sistemas, especialmente entre front-end e back-end, por ser simples,
+legível e compatível com diversas linguagens de programação.
